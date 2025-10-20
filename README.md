@@ -20,9 +20,9 @@ It splits documents into chunks, generates embeddings using **local Sentence-Tra
 ## Usage
 1. Place your `.txt` news articles inside `news_articles/` folder
 2. Run the app:
-```bash
-python app.py
-```
+   ```bash
+   python app.py
+   ```
 3. Example query:
    ```bash
    question = "tell me about databricks"
